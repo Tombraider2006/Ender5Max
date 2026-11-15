@@ -1,5 +1,5 @@
 ## Прошивка картографера с помощью Wsl из Windows
-
+#### Устарело. прошивать можно из принтера по статье [отсюда](https://pellcorp.github.io/creality-wiki/cartographer_flashing/)
 
 ### Установка wsl
 
